@@ -10,8 +10,8 @@ and music technology research.
   demonstration of music organized by Rhythm, Texture, and Pitch. [Code](https://github.com/SUYAJI/being-good-demo)
 - **[Blue Voice Simulation](https://bve-dash.vercel.app/)**: an independent 2026 working
   model of a cooperative community network. [Code](https://github.com/SUYAJI/Bvedashboard)
-- **[Field Kitchen](https://field-kitchen-chi.vercel.app/)**: a proof-of-concept planning
-  tool for small kitchens. [Code](https://github.com/SUYAJI/field-kitchen)
+- **[Field Kitchen](https://field-kitchen-chi.vercel.app/)**: a digital cookbook and
+  seasonal field guide that suggests what to make from the ingredients you have. [Code](https://github.com/SUYAJI/field-kitchen)
 - **[JUICED](https://suyaji.github.io/juiced/)**: a small musical puzzle game on a 3D
   handheld. [Code](https://github.com/SUYAJI/juiced)
 - **[Signal Console](https://suyaji.github.io/signal-console/)**: a browser instrument
